@@ -1,0 +1,77 @@
+{
+  "name": "onelinecode",
+  "displayName": "One Line Code",
+  "description": "Formatea el codigo seleccionado en una sola linea.",
+  "version": "0.0.1",
+  "publisher": "local",
+  "license": "MIT",
+  "packageManager": "pnpm@10.33.0",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/revione/onelinecode.git"
+  },
+  "engines": {
+    "vscode": "^1.90.0"
+  },
+  "categories": [
+    "Formatters",
+    "Other"
+  ],
+  "activationEvents": [
+    "onCommand:onelinecode.formatSelection"
+  ],
+  "main": "./out/extension.js",
+  "contributes": {
+    "commands": [
+      {
+        "command": "onelinecode.formatSelection",
+        "title": "One Line Code: Formatear seleccion en una linea",
+        "category": "One Line Code"
+      }
+    ],
+    "menus": {
+      "editor/context": [
+        {
+          "command": "onelinecode.formatSelection",
+          "when": "editorHasSelection",
+          "group": "1_modification@1"
+        }
+      ]
+    },
+    "keybindings": [
+      {
+        "command": "onelinecode.formatSelection",
+        "key": "ctrl+alt+1",
+        "mac": "cmd+alt+1",
+        "when": "editorTextFocus && editorHasSelection"
+      }
+    ],
+    "configuration": {
+      "title": "One Line Code",
+      "properties": {
+        "onelinecode.collapseWhitespace": {
+          "type": "boolean",
+          "default": true,
+          "description": "Colapsa espacios y tabs repetidos despues de quitar los saltos de linea."
+        },
+        "onelinecode.trimSelection": {
+          "type": "boolean",
+          "default": true,
+          "description": "Quita espacios al inicio y al final del texto seleccionado."
+        }
+      }
+    }
+  },
+  "scripts": {
+    "compile": "tsc -p ./",
+    "watch": "tsc -watch -p ./",
+    "test": "pnpm run compile && node ./out/formatter.test.js",
+    "package": "pnpm run compile && vsce package --no-dependencies"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "@types/vscode": "^1.90.0",
+    "@vscode/vsce": "^2.32.0",
+    "typescript": "^5.4.5"
+  }
+}
