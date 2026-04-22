@@ -52,7 +52,7 @@ Ejemplo:
 ```ts
 const user = {
   name: "Ada",
-  active: true
+  active: true,
 };
 ```
 
@@ -69,13 +69,13 @@ const user = { name: "Ada", active: true };
 **VSCodium:**
 
 ```bash
-echo "Downloading..." && curl -#L https://github.com/revione/onelinecode/raw/main/onelinecode-0.0.1.vsix -o /tmp/onelinecode.vsix && echo "Installing..." && codium --install-extension /tmp/onelinecode.vsix > /dev/null 2>&1 && rm -f /tmp/onelinecode.vsix && echo "Done!"
+echo "📦 Downloading..." && curl -#L https://github.com/revione/onelinecode/raw/main/onelinecode-0.0.1.vsix -o /tmp/jcl.vsix && echo "⚙️  Installing..." && codium --install-extension /tmp/jcl.vsix > /dev/null 2>&1 && rm -f /tmp/jcl.vsix && echo "✅ Done! "
 ```
 
 **VSCode:**
 
 ```bash
-echo "Downloading..." && curl -#L https://github.com/revione/onelinecode/raw/main/onelinecode-0.0.1.vsix -o /tmp/onelinecode.vsix && echo "Installing..." && code --install-extension /tmp/onelinecode.vsix > /dev/null 2>&1 && rm -f /tmp/onelinecode.vsix && echo "Done!"
+echo "📦 Downloading..." && curl -#L https://github.com/revione/onelinecode/raw/main/onelinecode-0.0.1.vsix -o /tmp/jcl.vsix && echo "⚙️  Installing..." && code --install-extension /tmp/jcl.vsix > /dev/null 2>&1 && rm -f /tmp/jcl.vsix && echo "✅ Done! "
 ```
 
 ### Manual Install
